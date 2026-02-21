@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import dotenv from 'dotenv';
+import * as dotenv from 'dotenv';
 import authRoutes from './routes/auth.routes.js';
 import fleetRoutes from './routes/fleet.routes.js';
 import pool from './config/db.js';
@@ -27,15 +27,3 @@ app.listen(PORT, async () => {
         console.error('❌ Failed to connect to MySQL database:', error);
     }
 });
-
-/*
-Walkthrough Checklist:
-- [x] Codebase Reorganization
-- [x] Create Directory Structure (frontend, backend, database)
-- [x] Move Database Schema & Scripts
-- [x] Move Backend Logic
-- [x] Move Frontend Assets & Source
-- [x] Update Configuration & root scripts
-- [x] Final Polish
-*/
-```
