@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 224 25% 98%;
+    --foreground: 224 71% 4%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+
+    --primary: 243 75% 59%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 224 25% 95%;
+    --secondary-foreground: 224 71% 4%;
+
+    --muted: 224 25% 95%;
+    --muted-foreground: 224 15% 45%;
+
+    --accent: 250 85% 65%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 224 25% 90%;
+    --input: 224 25% 90%;
+    --ring: 243 75% 59%;
+
+    --radius: 0.75rem;
+
+    /* Status colors - Refined */
+    --status-available: 160 84% 39%;
+    --status-available-bg: 160 84% 96%;
+    --status-on-trip: 243 75% 59%;
+    --status-on-trip-bg: 243 75% 96%;
+    --status-in-shop: 35 92% 50%;
+    --status-in-shop-bg: 35 92% 96%;
+    --status-retired: 224 15% 45%;
+    --status-retired-bg: 224 15% 96%;
+    --status-suspended: 0 84% 60%;
+    --status-suspended-bg: 0 84% 96%;
+    --status-on-duty: 160 84% 39%;
+    --status-on-duty-bg: 160 84% 96%;
+    --status-draft: 224 15% 45%;
+    --status-draft-bg: 224 25% 95%;
+    --status-dispatched: 243 75% 59%;
+    --status-dispatched-bg: 243 75% 96%;
+    --status-completed: 160 84% 39%;
+    --status-completed-bg: 160 84% 96%;
+    --status-cancelled: 0 84% 60%;
+    --status-cancelled-bg: 0 84% 96%;
+
+    /* Sidebar - Premium Dark */
+    --sidebar-background: 224 71% 4%;
+    --sidebar-foreground: 224 25% 90%;
+    --sidebar-primary: 243 75% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 224 71% 10%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 224 71% 12%;
+    --sidebar-ring: 243 75% 59%;
+    --sidebar-muted: 224 71% 15%;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 210 40% 98%;
+
+    --card: 224 71% 4%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 243 75% 59%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 224 71% 10%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 224 71% 10%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 250 85% 65%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 224 71% 12%;
+    --input: 224 71% 12%;
+    --ring: 243 75% 59%;
+
+    /* Status colors for dark mode */
+    --status-available: 160 84% 39%;
+    --status-available-bg: 160 84% 10%;
+    --status-on-trip: 243 75% 59%;
+    --status-on-trip-bg: 243 75% 10%;
+    --status-in-shop: 35 92% 50%;
+    --status-in-shop-bg: 35 92% 10%;
+    --status-retired: 224 15% 45%;
+    --status-retired-bg: 224 15% 10%;
+    --status-suspended: 0 84% 60%;
+    --status-suspended-bg: 0 84% 10%;
+    --status-on-duty: 160 84% 39%;
+    --status-on-duty-bg: 160 84% 10%;
+    --status-draft: 224 15% 45%;
+    --status-draft-bg: 224 71% 10%;
+    --status-dispatched: 243 75% 59%;
+    --status-dispatched-bg: 243 75% 10%;
+    --status-completed: 160 84% 39%;
+    --status-completed-bg: 160 84% 10%;
+    --status-cancelled: 0 84% 60%;
+    --status-cancelled-bg: 0 84% 10%;
+
+    /* Sidebar in dark mode */
+    --sidebar-background: 224 71% 2%;
+    --sidebar-foreground: 224 25% 90%;
+    --sidebar-accent: 224 71% 6%;
+    --sidebar-border: 224 71% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .status-badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-premium {
+    @apply bg-gradient-to-br from-primary via-primary/90 to-accent;
+  }
+
+  .bg-gradient-glass {
+    @apply bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-md border border-white/20;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+  }
+
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 8s ease infinite;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@layer base {
+  #lovable-badge {
+    display: none !important;
+  }
+}

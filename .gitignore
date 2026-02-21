@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.output/
+.vercel
+.netlify
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+backend/dist/
+frontend/dist/
+database/*.local.sql
